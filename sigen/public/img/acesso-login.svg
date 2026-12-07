@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustração de um painel de gestão e uma estante de produtos organizados">
+<defs><linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1F3A"/><stop offset="1" stop-color="#12305A"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#fundo)"/>
+<circle cx="700" cy="130" r="260" fill="#1E63F5" opacity="0.16"/>
+<circle cx="60" cy="880" r="300" fill="#19C7E6" opacity="0.1"/>
+<rect x="90" y="110" width="620" height="330" rx="24" fill="#F5F7FA"/>
+<circle cx="128" cy="148" r="7" fill="#19C7E6"/>
+<circle cx="152" cy="148" r="7" fill="#1E63F5"/>
+<circle cx="176" cy="148" r="7" fill="#12305A"/>
+<rect x="130" y="182" width="130" height="14" rx="7" fill="#DDE3EC"/>
+<rect x="130" y="208" width="90" height="10" rx="5" fill="#DDE3EC"/>
+<rect x="520" y="176" width="150" height="54" rx="12" fill="#E4F6EC"/>
+<line x1="540" y1="203" x2="560" y2="203" stroke="#12A15A" stroke-width="6" stroke-linecap="round"/>
+<line x1="560" y1="203" x2="574" y2="189" stroke="#12A15A" stroke-width="6" stroke-linecap="round"/>
+<rect x="134" y="340" width="48" height="60" rx="8" fill="#1E63F5"/>
+<rect x="212" y="305" width="48" height="95" rx="8" fill="#1E63F5"/>
+<rect x="290" y="320" width="48" height="80" rx="8" fill="#1E63F5"/>
+<rect x="368" y="270" width="48" height="130" rx="8" fill="#1E63F5"/>
+<rect x="446" y="285" width="48" height="115" rx="8" fill="#1E63F5"/>
+<rect x="524" y="235" width="48" height="165" rx="8" fill="#1E63F5"/>
+<rect x="602" y="195" width="48" height="205" rx="8" fill="#19C7E6"/>
+<line x1="120" y1="402" x2="680" y2="402" stroke="#DDE3EC" stroke-width="3" stroke-linecap="round"/>
+<line x1="158" y1="326" x2="236" y2="291" stroke="#0B1F3A" stroke-width="4" stroke-linecap="round" opacity="0.25"/>
+<line x1="236" y1="291" x2="314" y2="306" stroke="#0B1F3A" stroke-width="4" stroke-linecap="round" opacity="0.25"/>
+<line x1="314" y1="306" x2="392" y2="256" stroke="#0B1F3A" stroke-width="4" stroke-linecap="round" opacity="0.25"/>
+<line x1="392" y1="256" x2="470" y2="271" stroke="#0B1F3A" stroke-width="4" stroke-linecap="round" opacity="0.25"/>
+<line x1="470" y1="271" x2="548" y2="221" stroke="#0B1F3A" stroke-width="4" stroke-linecap="round" opacity="0.25"/>
+<line x1="548" y1="221" x2="626" y2="181" stroke="#0B1F3A" stroke-width="4" stroke-linecap="round" opacity="0.25"/>
+<rect x="96" y="500" width="14" height="250" rx="6" fill="#12305A"/>
+<rect x="690" y="500" width="14" height="250" rx="6" fill="#12305A"/>
+<rect x="90" y="748" width="620" height="16" rx="8" fill="#1C467E"/>
+<rect x="90" y="612" width="620" height="16" rx="8" fill="#1C467E"/>
+<rect x="130" y="530" width="90" height="82" rx="6" fill="#1E63F5"/>
+<rect x="169.0" y="530" width="12" height="82" rx="0" fill="#FFFFFF" opacity="0.35"/>
+<line x1="140" y1="544" x2="170.5" y2="544" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+<rect x="232" y="556" width="66" height="56" rx="6" fill="#FFFFFF"/>
+<rect x="259.0" y="556" width="12" height="56" rx="0" fill="#19C7E6" opacity="0.5"/>
+<line x1="242" y1="570" x2="261.7" y2="570" stroke="#DDE3EC" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+<rect x="312" y="520" width="80" height="92" rx="6" fill="#19C7E6"/>
+<rect x="346.0" y="520" width="12" height="92" rx="0" fill="#FFFFFF" opacity="0.35"/>
+<line x1="322" y1="534" x2="348.0" y2="534" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+<rect x="470" y="548" width="74" height="64" rx="6" fill="#1E63F5"/>
+<rect x="501.0" y="548" width="12" height="64" rx="0" fill="#FFFFFF" opacity="0.35"/>
+<line x1="480" y1="562" x2="503.3" y2="562" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+<rect x="556" y="530" width="100" height="82" rx="6" fill="#FFFFFF"/>
+<rect x="600.0" y="530" width="12" height="82" rx="0" fill="#19C7E6" opacity="0.5"/>
+<line x1="566" y1="544" x2="601.0" y2="544" stroke="#DDE3EC" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+<rect x="130" y="664" width="112" height="84" rx="6" fill="#FFFFFF"/>
+<rect x="180.0" y="664" width="12" height="84" rx="0" fill="#19C7E6" opacity="0.5"/>
+<line x1="140" y1="678" x2="180.4" y2="678" stroke="#DDE3EC" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+<rect x="256" y="686" width="70" height="62" rx="6" fill="#19C7E6"/>
+<rect x="285.0" y="686" width="12" height="62" rx="0" fill="#FFFFFF" opacity="0.35"/>
+<line x1="266" y1="700" x2="287.5" y2="700" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+<rect x="340" y="650" width="96" height="98" rx="6" fill="#1E63F5"/>
+<rect x="382.0" y="650" width="12" height="98" rx="0" fill="#FFFFFF" opacity="0.35"/>
+<line x1="350" y1="664" x2="383.2" y2="664" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+<rect x="452" y="676" width="80" height="72" rx="6" fill="#19C7E6"/>
+<rect x="486.0" y="676" width="12" height="72" rx="0" fill="#FFFFFF" opacity="0.35"/>
+<line x1="462" y1="690" x2="488.0" y2="690" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+<rect x="546" y="656" width="110" height="92" rx="6" fill="#1E63F5"/>
+<rect x="595.0" y="656" width="12" height="92" rx="0" fill="#FFFFFF" opacity="0.35"/>
+<line x1="556" y1="670" x2="595.5" y2="670" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+</svg>
